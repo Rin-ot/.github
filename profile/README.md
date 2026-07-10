@@ -23,5 +23,5 @@ Pythonをベースに複数言語で開発中。
 
 - ProxySSHClient
   - Proxy環境下でSSHを行えるWindows用クライアント。 HTTP/SOCKS4/SOCKS5に対応。
-  - [リポジトリ](https://github.com/Rin-ot/ProxySSHClient)
+  - ~~[リポジトリ](https://github.com/Rin-ot/ProxySSHClient)~~ ※現在一部有償化のため非公開。
 
